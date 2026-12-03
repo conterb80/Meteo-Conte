@@ -1,8 +1,9 @@
 name: Laboratorio Meteo - archivio previsioni
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 */6 * * *'
+  # Pianificazione sospesa il 2026-12-03: mantenere solo avvio manuale.
+  # schedule:
+  #   - cron: '17 */6 * * *'
 permissions:
   contents: write
 concurrency:
