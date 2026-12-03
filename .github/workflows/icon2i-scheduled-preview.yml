@@ -1,7 +1,8 @@
 name: ICON-2I scheduled preview refresh (isolated)
 on:
-  schedule:
-    - cron: '25 4,10,16,22 * * *'
+  # Pianificazione sospesa il 2026-12-03: mantenere solo avvio manuale.
+  # schedule:
+  #   - cron: '25 4,10,16,22 * * *'
   workflow_dispatch:
 permissions:
   contents: write
